@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Gobble &amp; Go — The Great Turkey Escape</title>
+<meta name="description" content="A turkey escapes becoming Thanksgiving dinner: outrun the farmer, dodge the oven and the carving knife, and run 3,000 metres to freedom.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="stage">
+  <div class="frame">
+    <canvas id="game" width="1280" height="720" aria-label="Gobble and Go: a turkey escape game. Use space to jump, down arrow to slide, shift to dash."></canvas>
+    <div class="controls" role="group" aria-label="Game controls">
+      <button id="btn-start" type="button">▶ Start the escape</button>
+      <button id="btn-restart" type="button" style="display:none">↻ Run again</button>
+      <button id="btn-pause" type="button">⏸ Pause</button>
+      <button id="btn-mute" type="button">Sound: On</button>
+    </div>
+  </div>
+  <p class="hint">Space / ↑ jump · ↓ slide &amp; hide · Shift dash · P pause · M mute — works with touch too.</p>
+  <p class="credit">Gobble &amp; Go — an original game, drawn and sounded in code. Built for the make.fun turkey escape bounty.</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
